@@ -282,7 +282,7 @@
     "irrigation_control_method": {
       "options": {
         "service": "Service",
-        "solem_toolkit": "Solem (BL2IP - Solem Toolkit service)"
+        "solem_toolkit": "Solem (BL-IP/LR-IP - Solem Toolkit service)"
       }
     },
     "weather_provider": {

@@ -5,7 +5,7 @@
 
 Integrate irrigation controllers into Home Assistant with support for manual watering, scheduled watering, station-level planning, rain-aware watering, current irrigation tracking and optional soil moisture protection.
 
-This integration was originally created for **Solem Bluetooth Watering Controllers** and has been tested with **Solem BL-IP**, but it can also control other irrigation systems, such as **Rain Bird**, when each station is exposed as a Home Assistant switch.
+This integration was originally created for **Solem Bluetooth Watering Controllers** and has been tested with **Solem BL-IP** and adapted for **Solem LR-IP** via Solem Toolkit, but it can also control other irrigation systems, such as **Rain Bird**, when each station is exposed as a Home Assistant switch.
 
 The integration supports different irrigation control methods:
 
@@ -715,7 +715,7 @@ Configure the integration using the **station switch control** method and select
 
 Yes.
 
-The integration was originally built for Solem Bluetooth controllers and has been tested with **Solem BL-IP**.
+The integration was originally built for Solem Bluetooth controllers and has been tested with **Solem BL-IP** and adapted for **Solem LR-IP** via Solem Toolkit.
 
 For Solem controllers, use the Solem Toolkit control method.
 

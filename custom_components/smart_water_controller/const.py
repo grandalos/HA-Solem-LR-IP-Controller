@@ -16,7 +16,7 @@ MONTHS = [
     "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"
 ]
 
-CHARACTERISTIC_UUID = "108b0002-eab5-bc09-d0ea-0b8f467ce8ee"
+CHARACTERISTIC_UUID = "121f0002-af51-43db-939e-b3b5c9033447"
 BLUETOOTH_TIMEOUT = "bluetooth_timeout"
 BLUETOOTH_MIN_TIMEOUT = 5
 BLUETOOTH_DEFAULT_TIMEOUT = 15
